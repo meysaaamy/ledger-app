@@ -10,20 +10,26 @@ jobs:
 
       - name: Find and extract project
         run: |
-          # اکسترکت کردن هرگونه فایل زیپ
-          find . -maxdepth 2 -iname "*.zip" -exec unzip -o {} \;
+          # پیدا کردن فایل زیپ در هر پوشه‌ای که باشد (حتی داخل workflows)
+          ZIP_FILE=$(find . -iname "*.zip" | head -n 1)
+          if [ -n "$ZIP_FILE" ]; then
+            echo "Found zip file: $ZIP_FILE"
+            unzip -o "$ZIP_FILE"
+          else
+            echo "No zip file found!"
+            exit 1
+          fi
 
-          # پیدا کردن محل واقعی فایل gradlew در هر پوشه‌ای که باشد
-          GRADLEW_PATH=$(find . -name "gradlew" | head -n 1)
-
+          # پیدا کردن محل فایل gradlew و انتقال محتویات به صفحه اصلی
+          GRADLEW_PATH=$(find . -name "gradlew" -not -path "*/.*" | head -n 1)
           if [ -n "$GRADLEW_PATH" ]; then
             PROJECT_DIR=$(dirname "$GRADLEW_PATH")
-            echo "Project found in $PROJECT_DIR"
+            echo "Project directory: $PROJECT_DIR"
             if [ "$PROJECT_DIR" != "." ]; then
               cp -rf "$PROJECT_DIR"/* . 2>/dev/null || true
             fi
           else
-            echo "ERROR: gradlew not found!"
+            echo "ERROR: gradlew not found inside zip!"
             ls -la
             exit 1
           fi
