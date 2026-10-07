@@ -1,0 +1,29 @@
+# Android build artifacts
+app/build/
+.gradle/
+build/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+
+# Test results
+app/build/reports/
+app/build/test-results/
+
+# Cache
+.cache/

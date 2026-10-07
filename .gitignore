@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+android/app/build/
+android/.gradle/
+android/build/
+android/.idea/
+android/*.iml
+android/local.properties
+android/gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+
+# Gradle
+.gradle/
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Keystore files (keep .example)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Cache directories
+.cache/
