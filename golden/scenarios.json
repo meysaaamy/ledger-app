@@ -1,0 +1,429 @@
+{
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "zeroFloatGatePassed": true,
+  "scenarioCount": 100,
+  "scenarios": [
+    {
+      "id": "seed_alloc_1",
+      "total": "57680400",
+      "weights": [
+        "16",
+        "9",
+        "4"
+      ],
+      "allocated": [
+        "31823669",
+        "17900814",
+        "7955917"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_2",
+      "total": "-67776094",
+      "weights": [
+        "17",
+        "1",
+        "8",
+        "24",
+        "8"
+      ],
+      "allocated": [
+        "-19865407",
+        "-1168553",
+        "-9348427",
+        "-28045280",
+        "-9348427"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_3",
+      "total": "-89753382",
+      "weights": [
+        "18",
+        "9",
+        "22"
+      ],
+      "allocated": [
+        "-32970630",
+        "-16485315",
+        "-40297437"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_4",
+      "total": "40160964",
+      "weights": [
+        "4",
+        "17",
+        "9"
+      ],
+      "allocated": [
+        "5354795",
+        "22757880",
+        "12048289"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_5",
+      "total": "43503858",
+      "weights": [
+        "13",
+        "4",
+        "22",
+        "7",
+        "19"
+      ],
+      "allocated": [
+        "8700772",
+        "2677160",
+        "14724383",
+        "4685031",
+        "12716512"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_6",
+      "total": "8372154",
+      "weights": [
+        "13",
+        "2"
+      ],
+      "allocated": [
+        "7255867",
+        "1116287"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_7",
+      "total": "24076345",
+      "weights": [
+        "6",
+        "7",
+        "0",
+        "5"
+      ],
+      "allocated": [
+        "8025448",
+        "9363023",
+        "0",
+        "6687874"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_8",
+      "total": "14413254",
+      "weights": [
+        "3",
+        "1",
+        "10",
+        "17",
+        "11"
+      ],
+      "allocated": [
+        "1029518",
+        "343173",
+        "3431727",
+        "5833936",
+        "3774900"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_9",
+      "total": "75466254",
+      "weights": [
+        "1",
+        "2",
+        "0",
+        "2"
+      ],
+      "allocated": [
+        "15093251",
+        "30186502",
+        "0",
+        "30186501"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_10",
+      "total": "-84653007",
+      "weights": [
+        "3",
+        "13"
+      ],
+      "allocated": [
+        "-15872439",
+        "-68780568"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_11",
+      "total": "39328474",
+      "weights": [
+        "13",
+        "22",
+        "24",
+        "24"
+      ],
+      "allocated": [
+        "6159881",
+        "10424415",
+        "11372089",
+        "11372089"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_12",
+      "total": "12989899",
+      "weights": [
+        "24",
+        "19",
+        "15",
+        "24",
+        "6"
+      ],
+      "allocated": [
+        "3542700",
+        "2804637",
+        "2214187",
+        "3542700",
+        "885675"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_13",
+      "total": "-57387443",
+      "weights": [
+        "2",
+        "13",
+        "3",
+        "2"
+      ],
+      "allocated": [
+        "-5738744",
+        "-37301838",
+        "-8608117",
+        "-5738744"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_14",
+      "total": "73530344",
+      "weights": [
+        "21",
+        "0",
+        "0",
+        "16"
+      ],
+      "allocated": [
+        "41733438",
+        "0",
+        "0",
+        "31796906"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_15",
+      "total": "59177041",
+      "weights": [
+        "10",
+        "18"
+      ],
+      "allocated": [
+        "21134658",
+        "38042383"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_16",
+      "total": "64524308",
+      "weights": [
+        "21",
+        "7",
+        "23",
+        "1"
+      ],
+      "allocated": [
+        "26057894",
+        "8685964",
+        "28539598",
+        "1240852"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_17",
+      "total": "31335981",
+      "weights": [
+        "22",
+        "10",
+        "16"
+      ],
+      "allocated": [
+        "14362325",
+        "6528329",
+        "10445327"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_18",
+      "total": "87977043",
+      "weights": [
+        "20",
+        "17",
+        "15",
+        "23"
+      ],
+      "allocated": [
+        "23460545",
+        "19941463",
+        "17595409",
+        "26979626"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_19",
+      "total": "-13735176",
+      "weights": [
+        "4",
+        "18",
+        "15",
+        "5",
+        "21"
+      ],
+      "allocated": [
+        "-872075",
+        "-3924336",
+        "-3270280",
+        "-1090093",
+        "-4578392"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_20",
+      "total": "-16698256",
+      "weights": [
+        "1",
+        "20"
+      ],
+      "allocated": [
+        "-795155",
+        "-15903101"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_21",
+      "total": "-16953591",
+      "weights": [
+        "4",
+        "4",
+        "0"
+      ],
+      "allocated": [
+        "-8476796",
+        "-8476795",
+        "0"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_22",
+      "total": "70754637",
+      "weights": [
+        "16",
+        "11"
+      ],
+      "allocated": [
+        "41928674",
+        "28825963"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_23",
+      "total": "74910112",
+      "weights": [
+        "22"
+      ],
+      "allocated": [
+        "74910112"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_24",
+      "total": "53055428",
+      "weights": [
+        "8",
+        "7"
+      ],
+      "allocated": [
+        "28296228",
+        "24759200"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    },
+    {
+      "id": "seed_alloc_25",
+      "total": "13185883",
+      "weights": [
+        "3",
+        "8",
+        "20",
+        "6",
+        "15"
+      ],
+      "allocated": [
+        "760724",
+        "2028597",
+        "5071494",
+        "1521448",
+        "3803620"
+      ],
+      "roundCheckNegHalf": "-2",
+      "roundCheckPosHalf": "3"
+    }
+  ]
+}
